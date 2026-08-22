@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBankApp</title>
+    <link rel="icon" href="assets/Atmicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--Bakgrundsbild-->
+    <img src="assets/Background_img.jpg" id="bakgrund" alt="bakgrundsbild">
+    <div class="container">
+        <div class="atm-card">
+
+            <header class="header">
+                <h1>
+                    <!--Icon i titeln-->
+                    <img src="assets/Atmicon.png" alt="icon" class="icon">
+                    MyBankApp
+                </h1>
+            </header>
+
+            <!-- Main -->
+            <div class="display" id="display">
+                Välkommen!<br>Logga in för att börja.
+            </div>
+            <input type="text" id="input" class="input-field" readonly placeholder="Inmatning visas här"
+                style="display: none;">
+
+            <!-- Knapparna 0-9-->
+            <div class="number-grid" id="numberGrid" style="display: none;">
+                <button class="number-btn" onclick="handleNumberClick('1')">1</button>
+                <button class="number-btn" onclick="handleNumberClick('2')">2</button>
+                <button class="number-btn" onclick="handleNumberClick('3')">3</button>
+                <button class="number-btn" onclick="handleNumberClick('4')">4</button>
+                <button class="number-btn" onclick="handleNumberClick('5')">5</button>
+                <button class="number-btn" onclick="handleNumberClick('6')">6</button>
+                <button class="number-btn" onclick="handleNumberClick('7')">7</button>
+                <button class="number-btn" onclick="handleNumberClick('8')">8</button>
+                <button class="number-btn" onclick="handleNumberClick('9')">9</button>
+                <!--Inloggningsknappar-->
+                <button class="clear-btn" onclick="clearInput()">Rensa</button>
+                <button class="number-btn" onclick="handleNumberClick('0')">0</button>
+                <button class="enter-btn" onclick="handleEnter()">Enter</button>
+            </div>
+
+            <!-- Visas vid ej inloggning -->
+            <div class="login-section" id="loginSection">
+                <input type="text" id="username" class="login-input" placeholder="Användarnamn">
+                <input type="password" id="password" class="login-input" placeholder="Lösenord">
+                <div class="login-buttons">
+                    <button class="login-btn" onclick="login()">Logga in</button>
+                    <button class="clear-login-btn" onclick="clearLogin()">Rensa</button>
+                </div>
+            </div>
+
+            <!-- Funktionsknappar visas endast när du är inloggad -->
+            <div class="function-buttons" id="functionButtons" style="display: none;">
+                <button class="function-btn balance-btn" onclick="showBalance()">Visa Saldo</button>
+                <button class="function-btn deposit-btn" onclick="deposit()">Insättning</button>
+                <button class="function-btn withdraw-btn" onclick="withdraw()">Uttag</button>
+                <button class="function-btn logout-btn" onclick="logout()">Logga ut</button>
+            </div>
+
+            <!-- Testinformation -->
+            <div class="test-info">
+                <p><strong>Testanvändare:</strong></p>
+                <p>Användarnamn: hugo <br> lösenord: 1234</p> <br>
+                <p>Användarnamn: sara <br> lösenord: 5678</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

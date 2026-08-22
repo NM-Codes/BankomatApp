@@ -1,0 +1,289 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: ('Background_img.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: "Arial", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+#bakgrund {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.atm-card {
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+}
+
+.display {
+  background: #2a2a2a;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid white;
+  min-height: 80px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  white-space: pre-line;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.input-field {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: white;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+  outline: none;
+  display: block;
+}
+
+.input-field::placeholder {
+  color: #888;
+}
+
+.number-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.number-btn,
+.clear-btn,
+.enter-btn {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.number-btn {
+  background: #6a5acd;
+  color: white;
+}
+
+.number-btn:hover {
+  background: #5a4fcf;
+  transform: translateY(-2px);
+}
+
+.clear-btn {
+  background: #dc2626;
+  color: white;
+}
+
+.clear-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+.enter-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.enter-btn:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+.login-section {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: white;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.login-input::placeholder {
+  color: #888;
+}
+
+.login-btn {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.login-buttons {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+}
+
+.clear-login-btn {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clear-login-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+.function-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.function-btn {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: white;
+}
+
+.balance-btn {
+  background: #2563eb;
+}
+
+.balance-btn:hover {
+  background: #1d4ed8;
+}
+
+.deposit-btn {
+  background: #16a34a;
+}
+
+.deposit-btn:hover {
+  background: #15803d;
+}
+
+.withdraw-btn {
+  background: #ea580c;
+}
+
+.withdraw-btn:hover {
+  background: #c2410c;
+}
+
+.logout-btn {
+  background: #dc2626;
+}
+
+.logout-btn:hover {
+  background: #b91c1c;
+}
+
+.function-btn:hover {
+  transform: translateY(-2px);
+}
+
+.test-info {
+  font-size: 12px;
+  color: #ccc;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 15px;
+  text-align: center;
+}
+
+.test-info p {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 10px;
+  }
+
+  .atm-card {
+    padding: 20px;
+  }
+
+  .header h1 {
+    font-size: 20px;
+  }
+
+  .number-btn,
+  .clear-btn,
+  .enter-btn {
+    padding: 12px;
+    font-size: 16px;
+  }
+}
